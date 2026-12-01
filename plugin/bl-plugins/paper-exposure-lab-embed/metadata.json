@@ -1,0 +1,10 @@
+{
+    "author": "Nick Makes Things",
+    "email": "",
+    "website": "https://nickmakesthings.com",
+    "version": "1.0",
+    "releaseDate": "2026-12-01",
+    "license": "MIT",
+    "compatible": "3.0",
+    "notes": "Auto-sizes Paper Exposure Lab iframes so they never show an inner scrollbar."
+}

@@ -1,0 +1,7 @@
+{
+    "plugin-data":
+    {
+        "name": "Paper Exposure Lab Embed",
+        "description": "Resizes embedded Paper Exposure Lab iframes to fit their content. Add an iframe with class pel-embed to any page."
+    }
+}
